@@ -1,0 +1,8 @@
+timestamp,request_id,feedback_label
+2026-03-31T00:52:59.783576,test123,phishing
+2026-03-31T18:14:28.478223,<paste_id>,phishing,URGENT: Your bank account is suspended!,sms,0.8
+2026-04-01T13:18:08.765915,10f766ad-dd2f-43bd-8c85-8138cd38a09c,safe,,sms,0.0,vij
+2026-04-01T17:59:15.710833,<paste_id>,phishing,http://paypa1.com/login,url,0.8,testuser
+2026-04-01T18:05:00.317414,<request_id>,phishing,http://paypa1.com/login,url,0.8,testuser
+2026-04-01T18:20:43.416238,<paste_id_here>,phishing,http://paypa1.com/login,url,0.8,testuser
+2026-04-01T18:24:40.618680,<paste_id_here>,phishing,http://paypa1.com/login,url,0.8,testuser
